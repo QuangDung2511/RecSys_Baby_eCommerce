@@ -1,0 +1,10 @@
+polars
+numpy
+lightgbm
+implicit
+matplotlib
+seaborn
+scikit-learn
+scipy
+tqdm
+jupyter

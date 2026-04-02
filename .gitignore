@@ -1,0 +1,15 @@
+# Raw Data
+data/*_raw.parquet
+data/users_raw.parquet
+data/items_raw.parquet
+data/purchases_raw.parquet
+
+# Extremely large parquet files (WARNING: GitHub limit is 100MB)
+data/candidates_gt_users.parquet 
+*.parquet
+
+# Standard python ignores
+__pycache__/
+*.py[cod]
+.env
+.ipynb_checkpoints/

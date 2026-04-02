@@ -1,0 +1,14 @@
+# FILE PATHS
+# All paths are relative to the project root
+paths:
+  data_raw: "data"                           # Path to original raw files (users_raw.parquet, items_raw.parquet, etc.)
+  retrieval_output: "data/retrieval_output"  # Path to save candidate generation outputs
+  features_output: "data/features_output"    # Path to save feature engineering outputs
+  ranker_output: "data"                      # Path to save ranker models and final submissions
+  temp_dir: "data/temp_pipeline"             # Path for temporary chunking during memory-intensive ops
+
+# MODEL HYPERPARAMETERS
+retrieval:
+  als_factors: 64
+  als_iterations: 15
+  n_als_candidates: 150
